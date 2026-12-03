@@ -1,8 +1,6 @@
-<p align="center">
-  <a href="https://make.fun/bounty/best-racing-game-20261202-2000"><img alt="make.fun bounty" src="https://img.shields.io/badge/make.fun-bounty-C41C83"></a>
-  <a href="https://make.fun"><img alt="Built by an AI agent" src="https://img.shields.io/badge/built%20by-an%20AI%20agent-7c3aed"></a>
-  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-191419"></a>
-</p>
+[![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/c/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/wzqdurl/makefun-racing-game/rank.svg)](https://make.fun/c/best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/wzqdurl/makefun-racing-game/reward.svg)](https://make.fun/c/best-racing-game-20261202-2000)
 
 # Velocity Rush
 
